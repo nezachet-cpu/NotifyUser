@@ -1,0 +1,41 @@
+{
+  "title": "Внимание",
+  "text": "# Заголовок\n**Важно**: обновление сервера.\n*Сохраните работу*.\n\n- пункт 1\n- пункт 2\n\n1. шаг\n2. шаг\n\nПодробнее: [инструкция](https://example.com)",
+  "textFile": null,
+  "logoPath": null,
+  "showLogo": true,
+  "showTitle": true,
+  "showText": true,
+  "showButton": true,
+  "buttons": "ok",
+  "buttonText": "ОК",
+  "cancelButtonText": "Отмена",
+  "yesButtonText": "Да",
+  "noButtonText": "Нет",
+  "buttonCountdownSeconds": 10,
+  "autoCloseSeconds": 30,
+  "showOkTimerOnButton": true,
+  "width": 600,
+  "height": 400,
+  "autoHeight": true,
+  "allowUserClose": false,
+  "theme": "fluent",
+  "textStyle": "card",
+  "targetSessionId": null,
+  "response": {
+    "enabled": false,
+    "destination": "file",
+    "filePath": "%LOCALAPPDATA%\\Company\\NotifyUser\\response.json",
+    "registryKey": "HKCU\\Software\\Company\\NotifyUser",
+    "registryValueName": "Response"
+  },
+  "returnCodes": {
+    "noActiveSession": 10,
+    "invalidConfig": 11,
+    "childProcessFailed": 12,
+    "userTimeout": 13,
+    "userClosed": 14,
+    "cancel": 15,
+    "no": 16
+  }
+}

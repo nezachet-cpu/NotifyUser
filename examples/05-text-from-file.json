@@ -1,0 +1,8 @@
+{
+  // Текст берётся из файла рядом с этим JSON; markdown определяется по расширению .md.
+  "title": "Правила работы с персональными данными",
+  "textFile": "05-policy.md",
+  "buttonText": "Ознакомлен",
+  "buttonCountdownSeconds": 15,
+  "width": 640
+}

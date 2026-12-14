@@ -1,0 +1,14 @@
+{
+  // Вопрос Да/Нет, ответ пишется в реестр пользователя (HKCU).
+  "title": "Перезагрузить компьютер сейчас?",
+  "text": "Установлены обновления безопасности. Чтобы они вступили в силу, нужна перезагрузка.\n\n1. Сохраните документы\n2. Нажмите **Да** — перезагрузка начнётся через 5 минут\n3. Нажмите **Нет** — напомним через час",
+  "buttons": "yesNo",
+  "theme": "aurora",
+  "response": {
+    "enabled": true,
+    "destination": "registry",
+    "registryKey": "HKCU\\Software\\Company\\NotifyUser",
+    "registryValueName": "RestartAnswer"
+  },
+  "returnCodes": { "no": 20 }
+}

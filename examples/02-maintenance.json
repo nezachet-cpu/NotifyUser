@@ -1,0 +1,15 @@
+{
+  // Плановые работы: OK / «Напомнить позже», кнопки блокируются на 10 секунд,
+  // выбор пользователя записывается в файл.
+  "title": "Плановое обслуживание",
+  "text": "## Перезагрузка сервера\n**Сегодня в 22:00** сервер будет перезагружен. *Сохраните открытые документы* заранее.\n\n- почта и файлы будут недоступны около 15 минут\n- после перезагрузки войдите заново\n\nПодробнее: [инструкция](https://example.com/maintenance)",
+  "buttons": "okCancel",
+  "buttonText": "Понятно",
+  "cancelButtonText": "Напомнить позже",
+  "buttonCountdownSeconds": 10,
+  "response": {
+    "enabled": true,
+    "destination": "file",
+    "filePath": "%LOCALAPPDATA%\\Company\\NotifyUser\\maintenance.json"
+  }
+}

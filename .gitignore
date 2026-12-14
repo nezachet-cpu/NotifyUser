@@ -1,0 +1,19 @@
+# Build output (build.cmd)
+publish/
+*.exe
+*.pdb
+
+# Previous implementation, kept locally for reference only
+Old/
+
+# Local runtime files
+*.log
+response.json
+
+# Editors and OS
+.vs/
+.vscode/
+*.suo
+*.user
+Thumbs.db
+desktop.ini
